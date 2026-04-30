@@ -1,0 +1,2 @@
+requests>=2.28.0
+# notify — 青龙面板内置模块，无需 pip 安装
